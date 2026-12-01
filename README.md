@@ -1,2 +1,2 @@
-# -argocd-learning
+# argocd-learning
 Learning Argo CD and GitOps
