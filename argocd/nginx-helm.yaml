@@ -10,9 +10,8 @@ spec:
     targetRevision: main
     path: charts/nginx
     helm:
-      parameters:
-        - name: replicaCount
-          value: "3"
+      valueFiles:
+        - values-dev.yaml
   destination:
     server: https://kubernetes.default.svc
     namespace: nginx-helm
